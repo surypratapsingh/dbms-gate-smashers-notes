@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DBMS Complete Notes — Gate Smashers · 140 lectures</title>
+<meta name="description" content="Lecture-by-lecture notes for the Gate Smashers DBMS Complete Playlist: 140 lectures, real video stills, exam-first revision points.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="progress" id="progress"></div>
+
+<header class="hero">
+  <p class="kicker">Gate Smashers · DBMS Complete Playlist</p>
+  <h1>DBMS, lecture by lecture</h1>
+  <p class="sub">All <strong>140 lectures</strong> of the DBMS Complete Playlist, in the order the course teaches them — with the real stills from each video and the board diagram explained beside it.</p>
+  <div class="hero-stats">
+    <div><b>140</b><span>lectures</span></div>
+    <div><b>560</b><span>real stills</span></div>
+    <div><b>12</b><span>units</span></div>
+  </div>
+  <div class="hero-actions">
+    <a class="btn primary" href="https://www.youtube.com/playlist?list=PLxCzCOWd7aiFAN6I8CuViBuCdJgiOkT2Y" target="_blank" rel="noopener">Open the playlist ↗</a>
+    <a class="btn" href="notes.md">Plain markdown notes</a>
+  </div>
+</header>
+
+<nav class="toolbar">
+  <input id="search" type="search" placeholder="Search a lecture, key or term…" aria-label="Search lectures">
+  <div class="chips" id="chips"></div>
+</nav>
+
+<main>
+  <p class="count" id="count"></p>
+  <div id="lectures"><p class="empty">Loading notes…</p></div>
+  <p class="empty" id="empty" hidden>No lecture matches that search.</p>
+</main>
+
+<footer>
+  <p><strong>Source:</strong> <a href="https://www.youtube.com/playlist?list=PLxCzCOWd7aiFAN6I8CuViBuCdJgiOkT2Y" target="_blank" rel="noopener">DBMS (Database Management System) Complete Playlist</a> by Gate Smashers.</p>
+  <p class="fine">Stills are served by YouTube's own image CDN and are frames from the linked videos, shown for study and reference. Notes summarise each lecture; they are a study aid, not a transcript.</p>
+</footer>
+
+<div class="lightbox" id="lightbox" hidden>
+  <button class="lb-close" id="lbClose" aria-label="Close">×</button>
+  <figure>
+    <img id="lbImg" alt="">
+    <figcaption id="lbCap"></figcaption>
+  </figure>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
