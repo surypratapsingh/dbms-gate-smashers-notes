@@ -4,11 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>DBMS Complete Notes — Gate Smashers · 140 lectures</title>
-<meta name="description" content="Lecture-by-lecture notes for the Gate Smashers DBMS Complete Playlist: 140 lectures, real video stills, exam-first revision points.">
+<meta name="description" content="Lecture-by-lecture notes for the Gate Smashers DBMS Complete Playlist: 140 lectures, a chalkboard diagram for every one, real video stills and exam-first revision points.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Kalam:wght@400;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="board.css">
 </head>
 <body>
 <div class="progress" id="progress"></div>
@@ -16,15 +17,17 @@
 <header class="hero">
   <p class="kicker">Gate Smashers · DBMS Complete Playlist</p>
   <h1>DBMS, lecture by lecture</h1>
-  <p class="sub">All <strong>140 lectures</strong> of the DBMS Complete Playlist, in the order the course teaches them — with the real stills from each video and the board diagram explained beside it.</p>
+  <p class="sub">All <strong>140 lectures</strong> of the DBMS Complete Playlist, in the order the course teaches them — each with the board diagram drawn out in chalk, the real stills from the video, and the idea in one paragraph.</p>
   <div class="hero-stats">
     <div><b>140</b><span>lectures</span></div>
+    <div><b>140</b><span>board diagrams</span></div>
     <div><b>560</b><span>real stills</span></div>
     <div><b>12</b><span>units</span></div>
   </div>
   <div class="hero-actions">
     <a class="btn primary" href="https://www.youtube.com/playlist?list=PLxCzCOWd7aiFAN6I8CuViBuCdJgiOkT2Y" target="_blank" rel="noopener">Open the playlist ↗</a>
     <a class="btn" href="notes.md">Plain markdown notes</a>
+    <a class="btn" href="units.md">Unit guide</a>
   </div>
 </header>
 
@@ -34,6 +37,7 @@
 </nav>
 
 <main>
+  <section class="unit-note" id="unitNote" hidden></section>
   <p class="count" id="count"></p>
   <div id="lectures"><p class="empty">Loading notes…</p></div>
   <p class="empty" id="empty" hidden>No lecture matches that search.</p>
@@ -41,7 +45,7 @@
 
 <footer>
   <p><strong>Source:</strong> <a href="https://www.youtube.com/playlist?list=PLxCzCOWd7aiFAN6I8CuViBuCdJgiOkT2Y" target="_blank" rel="noopener">DBMS (Database Management System) Complete Playlist</a> by Gate Smashers.</p>
-  <p class="fine">Stills are served by YouTube's own image CDN and are frames from the linked videos, shown for study and reference. Notes summarise each lecture; they are a study aid, not a transcript.</p>
+  <p class="fine">Stills are served by YouTube's own image CDN and are frames from the linked videos, shown for study and reference. Board diagrams redraw each lecture's stated diagram in chalk. Notes summarise each lecture; they are a study aid, not a transcript.</p>
 </footer>
 
 <div class="lightbox" id="lightbox" hidden>
@@ -52,6 +56,7 @@
   </figure>
 </div>
 
+<script src="whiteboard.js"></script>
 <script src="app.js"></script>
 </body>
 </html>
